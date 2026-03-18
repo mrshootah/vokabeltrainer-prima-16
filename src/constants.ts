@@ -1,0 +1,51 @@
+import { Lesson } from './types';
+
+export const initialLessons: Lesson[] = [
+  {
+    id: 'lesson-16',
+    title: 'Lektion 16: Den Willen der Götter erkennen',
+    description: 'Vokabeln zur Lektion 16: Schicksal, Orakel und die Perserkriege.',
+    vocabulary: [
+      { latin: 'ā / ab', german: 'von, von ... herab', grammar: 'Präp. m. Abl.' },
+      { latin: 'accidere, accidō, accidī', german: 'geschehen, sich ereignen', grammar: 'v., 3. Konj.' },
+      { latin: 'adesse, adsum, adfuī', german: 'da sein, helfen', grammar: 'v., unregelm.' },
+      { latin: 'adīre, adeō, adiī', german: 'herantreten (an), aufsuchen, angreifen', grammar: 'v., unregelm.' },
+      { latin: 'animus, animī', german: 'der Geist, der Mut, das Herz', grammar: 'n., m., o-Dekl.' },
+      { latin: 'Apollō, Apollinis', german: 'Apollon', grammar: 'n., m., 3. Dekl.' },
+      { latin: 'Athēnae, Athēnārum', german: 'Athen', grammar: 'n., f. Pl., a-Dekl.' },
+      { latin: 'audīre, audiō, audīvī', german: 'hören', grammar: 'v., i-Konj.' },
+      { latin: 'auxilium, auxiliī', german: 'die Hilfe', grammar: 'n., n., o-Dekl.' },
+      { latin: 'brevis, brevis, breve', german: 'kurz', grammar: 'adj., 3. Dekl.' },
+      { latin: 'capere, capiō, cēpī', german: 'nehmen, ergreifen, erobern', grammar: 'v., Misch-Konj.' },
+      { latin: 'cīvitās, cīvitātis', german: 'der Staat, das Bürgerrecht', grammar: 'n., f., 3. Dekl.' },
+      { latin: 'clārus, clāra, clārum', german: 'klar, hell, berühmt', grammar: 'adj., a/o-Dekl.' },
+      { latin: 'cōnsilium, cōnsiliī', german: 'der Plan, der Rat(schlag)', grammar: 'n., n., o-Dekl.' },
+      { latin: 'dare, dō, dedī', german: 'geben', grammar: 'v., a-Konj.' },
+      { latin: 'dēbēre, dēbeō, dēbuī', german: 'müssen, sollen, schulden', grammar: 'v., e-Konj.' },
+      { latin: 'dēfendere, dēfendō, dēfendī', german: 'abwehren, verteidigen', grammar: 'v., 3. Konj.' },
+      { latin: 'deus, deī', german: 'der Gott, die Gottheit', grammar: 'n., m., o-Dekl.' },
+      { latin: 'facere, faciō, fēcī', german: 'machen, tun, handeln', grammar: 'v., Misch-Konj.' },
+      { latin: 'fātum, fātī', german: 'das Schicksal, der Götterspruch', grammar: 'n., n., o-Dekl.' },
+      { latin: 'fīnis, fīnis', german: 'das Ende, die Grenze, das Ziel', grammar: 'n., m., 3. Dekl.' },
+      { latin: 'habēre, habeō, habuī', german: 'haben, halten', grammar: 'v., e-Konj.' },
+      { latin: 'hostis, hostis', german: 'der Feind', grammar: 'n., m., 3. Dekl.' },
+      { latin: 'intellegere, intellegō, intellēxī', german: 'merken, verstehen, begreifen', grammar: 'v., 3. Konj.' },
+      { latin: 'iubēre, iubeō, iussī', german: 'anordnen, befehlen', grammar: 'v., e-Konj.' },
+      { latin: 'magnus, magna, magnum', german: 'groß, bedeutend', grammar: 'adj., a/o-Dekl.' },
+      { latin: 'mittere, mittō, mīsī', german: 'schicken, werfen', grammar: 'v., 3. Konj.' },
+      { latin: 'nāvis, nāvis', german: 'das Schiff', grammar: 'n., f., 3. Dekl.' },
+      { latin: 'omnis, omnis, omne', german: 'jeder, ganz; Pl. alle', grammar: 'adj., 3. Dekl.' },
+      { latin: 'ōrāculum, ōrāculī', german: 'das Orakel, der Götterspruch', grammar: 'n., n., o-Dekl.' },
+      { latin: 'parāre, parō, parāvī', german: '(vor)bereiten, vorhaben', grammar: 'v., a-Konj.' },
+      { latin: 'patria, patriae', german: 'die Heimat', grammar: 'n., f., a-Dekl.' },
+      { latin: 'petere, petō, petīvī', german: 'bitten, verlangen, aufsuchen', grammar: 'v., 3. Konj.' },
+      { latin: 'pūgnāre, pūgnō, pūgnāvī', grammar: 'v., a-Konj.', german: 'kämpfen' },
+      { latin: 'respondēre, respondeō, respondī', german: 'antworten', grammar: 'v., e-Konj.' },
+      { latin: 'servāre, servō, servāvī', german: 'retten, bewahren', grammar: 'v., a-Konj.' },
+      { latin: 'superāre, superō, superāvī', german: 'besiegen, überwinden', grammar: 'v., a-Konj.' },
+      { latin: 'urbs, urbis', german: 'die Stadt, die Hauptstadt', grammar: 'n., f., 3. Dekl.' },
+      { latin: 'vincere, vincō, vīcī', german: 'siegen, besiegen', grammar: 'v., 3. Konj.' },
+      { latin: 'virtūs, virtūtis', german: 'die Tapferkeit, die Leistung', grammar: 'n., f., 3. Dekl.' }
+    ]
+  }
+];
